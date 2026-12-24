@@ -1,0 +1,14 @@
+name: code_app
+publish_to: none
+version: 2.0.0+2
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  path_provider: ^2.1.0
+  file_selector: ^1.0.3
+  share_plus: ^11.0.0
+flutter:
+  uses-material-design: true
