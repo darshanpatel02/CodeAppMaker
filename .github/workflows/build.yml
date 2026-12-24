@@ -10,7 +10,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: {channel: stable}
       - run: rm -rf android && flutter create --platforms=android --org com.sagar --project-name code_app .
-      - run: cp native/MainActivity.kt android/app/src/main/kotlin/com.sagar/code_app/MainActivity.kt
+      - run: cp native/MainActivity.kt android/app/src/main/kotlin/com/sagar/code_app/MainActivity.kt
       - run: rm -rf test && flutter pub get && flutter build apk --release
       - uses: actions/upload-artifact@v4
         with: {name: apk, path: build/app/outputs/flutter-apk/app-release.apk}
